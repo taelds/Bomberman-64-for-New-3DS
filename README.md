@@ -5,6 +5,9 @@
 
 ---
 
+EDIT: No longer necessary to build the port. Just download the last release, follow the instructions and that's it!
+Edit: Ya no es necesario construir el port, solo descarga la ultima version desde releases, sigue las instrucciones y listo!.
+
 ## Español
 
 Port de Bomberman 64 a New Nintendo 3DS a partir de [BM64Recomp](https://github.com/RevoSucks/BM64Recomp)
